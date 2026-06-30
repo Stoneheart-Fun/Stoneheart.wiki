@@ -1,3 +1,5 @@
+# Stonehearth's Modding Guide
+
 The modding guide is a "how-to" approach to modding, step by step. We've divided it in several groups, from more basic to more advanced. It also includes explanations about the different types of scripts that we can find in the game.
 
 In this guide we'll explain all the nuts and bolts of modding Stonehearth, how to make mods from scratch and how to speed up your modding using tools.
