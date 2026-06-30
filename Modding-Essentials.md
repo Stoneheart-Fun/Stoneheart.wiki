@@ -2,7 +2,7 @@ In this guide we'll talk about how to start modding, what things can be modded, 
 
 Please read the contents of this guide before attempting to do any modding. The basic, intermediate and advanced guides assume that you know all the essentials explained here.
 
-Table of Contents
+## Table of Contents
 
 1. [Managing mods](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/managing/index.html) : where to get mods and how to enable / disable them.
    1. [Steam Workshop mods](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/managing/workshop/index.html) : all about installing and uploading Steam Workshop mods.
