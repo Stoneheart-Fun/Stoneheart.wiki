@@ -1,4 +1,4 @@
-Welcome to the Stonehearth modding guide!
+# Welcome to the Stonehearth modding guide!
 
 The modding guide is a "how-to" approach to modding, step by step. We've divided it in several groups, from more basic to more advanced. It also includes explanations about the different types of scripts that we can find in the game.
 
