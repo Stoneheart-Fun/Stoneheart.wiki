@@ -17,7 +17,7 @@ Everything begins by designing and planning. So take a moment to write your idea
 If you feel overwhelmed by all that you want to do, you can get help from fellow modders. For example, some users know how to make nice models or animations, but have trouble with the programming side, and viceversa. Some of the best mods out there were started by teams of two or more modders. So feel free to share your ideas or ask questions at our forums: https://discourse.stonehearth.net/c/modding
 
 ## Table of Contents
-* [Modding Essentials](/Modding-Essentials) : The must-read topics for beginners.
+* [Modding Essentials](Modding-Essentials) : The must-read topics for beginners.
 * [Basic Modding](https://brunosupremo.github.io/modding_guide/modding_guide/basic/index.html) : How to make simple mods to get you started.
 * [Intermediate Modding](https://brunosupremo.github.io/modding_guide/modding_guide/intermediate/index.html) : More complex modding topics.
 * [Advanced Modding](https://brunosupremo.github.io/modding_guide/modding_guide/advanced/index.html) : Scripting-heavy topics.
