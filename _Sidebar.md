@@ -1,36 +1,35 @@
-**[Stonehearth's Modding Guide](./)**
-***
+**[Stonehearth's Modding Guide](./)**<br><br>
 **[Modding Essentials](Modding-Essentials)**<br>
-&ensp;[Managing mods](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/managing/index.html)<br>
-&emsp;[Steam Workshop mods](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/managing/workshop/index.html)<br>
-&emsp;[Local mods](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/managing/unmanaged/index.html)<br>
-&ensp;[Programming Languages](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/programming_languages/index.html)<br>
-&ensp;[Tools for modding](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/tools/index.html)<br>
-&ensp;[The Stonehearth mod](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/stonehearth/index.html)<br>
-&ensp;[Small intro to JSON](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/json/index.html)<br>
-&ensp;[The manifest](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/manifest/index.html)<br>
-&ensp;[Entities and components](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/entities_components/index.html)<br>
-&ensp;[Mixins](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/mixins/index.html)<br>
-&ensp;[Mixintos and overrides](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/mixintos_overrides/index.html)<br>
-&ensp;[Mixintypes](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/removing/index.html)<br>
-&ensp;[Localization](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/localization/index.html)<br>
-&ensp;[How to debug your errors](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/debugging/index.html)<br>
-&ensp;[Using debug tools](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/debugtools/index.html)<br>
-&emsp;[The debugtools mod](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/debugtools/debugtools_mod/index.html)<br>
-&emsp;[The default console](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/debugtools/default_console/index.html)<br>
-&ensp;[Startermod example](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/startermods/index.html)<br>
-&ensp;[How to save time with SHED](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/shed/index.html)
-* [Basic Modding](https://brunosupremo.github.io/modding_guide/modding_guide/basic/index.html)
-* [Art Workflow](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/index.html)
-* [Creating models](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/modeling/index.html)
-* [Creating 2D assets](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/icons/index.html)
-* [Creating effects](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/index.html)
-* [Animations](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/animations/index.html)
-* [For existing entities](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/animations/anim_existing/index.html)
-* [For custom entities](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/animations/anim_custom/index.html)
-* [Particle effects](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/cubemitters/index.html)
-* [Light effects](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/animated_lights/index.html)
-* [Other effects](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/other_effects/index.html)
+&nbsp;[Managing mods](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/managing/index.html)<br>
+&ensp;[Steam Workshop mods](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/managing/workshop/index.html)<br>
+&ensp;[Local mods](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/managing/unmanaged/index.html)<br>
+&nbsp;[Programming Languages](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/programming_languages/index.html)<br>
+&nbsp;[Tools for modding](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/tools/index.html)<br>
+&nbsp;[The Stonehearth mod](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/stonehearth/index.html)<br>
+&nbsp;[Small intro to JSON](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/json/index.html)<br>
+&nbsp;[The manifest](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/manifest/index.html)<br>
+&nbsp;[Entities and components](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/entities_components/index.html)<br>
+&nbsp;[Mixins](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/mixins/index.html)<br>
+&nbsp;[Mixintos and overrides](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/mixintos_overrides/index.html)<br>
+&nbsp;[Mixintypes](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/removing/index.html)<br>
+&nbsp;[Localization](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/localization/index.html)<br>
+&nbsp;[How to debug your errors](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/debugging/index.html)<br>
+&nbsp;[Using debug tools](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/debugtools/index.html)<br>
+&nbsp;[The debugtools mod](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/debugtools/debugtools_mod/index.html)<br>
+&nbsp;[The default console](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/debugtools/default_console/index.html)<br>
+&nbsp;[Startermod example](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/startermods/index.html)<br>
+&nbsp;[How to save time with SHED](https://brunosupremo.github.io/modding_guide/modding_guide/essentials/shed/index.html)<br><br>
+**[Basic Modding](https://brunosupremo.github.io/modding_guide/modding_guide/basic/index.html)**<br>
+&nbsp;[Art Workflow](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/index.html)<br>
+&ensp;[Creating models](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/modeling/index.html)<br>
+&ensp;[Creating 2D assets](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/icons/index.html)<br>
+&ensp;[Creating effects](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/index.html)<br>
+&emsp;[Animations](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/animations/index.html)<br>
+&emsp;&nbsp;[For existing entities](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/animations/anim_existing/index.html)<br>
+&emsp;&nbsp;[For custom entities](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/animations/anim_custom/index.html)<br>
+&emsp;[Particle effects](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/cubemitters/index.html)<br>
+&emsp;[Light effects](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/animated_lights/index.html)<br>
+&emsp;[Other effects](https://brunosupremo.github.io/modding_guide/modding_guide/basic/art/vfx/other_effects/index.html)
 * [Adding new items](https://brunosupremo.github.io/modding_guide/modding_guide/basic/adding_items/index.html)
 * [Entity Forms](https://brunosupremo.github.io/modding_guide/modding_guide/basic/adding_items/entity_forms/index.html)
 * [Adding items manually](https://brunosupremo.github.io/modding_guide/modding_guide/basic/adding_items/cloning_manually/index.html)
